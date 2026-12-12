@@ -97,4 +97,12 @@
     .saiba-mais p {
         text-align: left;
     }
+
+    .logo-linguagem{
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 12px;
+}
 }
