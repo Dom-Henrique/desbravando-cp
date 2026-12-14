@@ -58,8 +58,8 @@ Este projeto é resultado da colaboração de pessoas de diferentes nacionalidad
 | Contribuidor | GitHub |
 |:---:|:---:|
 | **João (Dom) Henrique de Oliveira Saturnino 🇧🇷** | @Dom-Henrique |
-| **Josenildo Ferraz Dias 🇧🇷** | @prog-ferraz |
-| **Ronaldy Pereira dos Santos 🇧🇷** | @Ronald5344 |
+| **Josenildo Ferraz Dias Filho 🇧🇷** | @prog-ferraz |
+| **Ronaldy dos Santos Pereira 🇧🇷** | @Ronald5344 |
 | **Zerson Julio Nhaga 🇬🇼** | @julionhagajuelson-hue |
 ---
 <!-- </div> -->
